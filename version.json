@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
-  "firmware": "https://github.com/WaiPhyo-HTD/WaterTankRemoteOTA/releases/download/v1.0.1/firmware.bin",
-  "sha256": "505EA75840A165769E4140D98859CC52487BEEF863A316A6DDE26F13EC81ADEC"
+  "version": "1.0.2",
+  "firmware": "https://github.com/WaiPhyo-HTD/WaterTankRemoteOTA/releases/download/v1.0.2/firmware.bin",
+  "sha256": "2FA1B700737C075DF844E0C86C658D862C8AD32C17778A6F721BEB454F67D559"
 }
